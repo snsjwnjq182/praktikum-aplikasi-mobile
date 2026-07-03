@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "55995452820",
+    "firebase_url": "https://latihanfirebase-f694f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "latihanfirebase-f694f",
+    "storage_bucket": "latihanfirebase-f694f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55995452820:android:2e5f6120d80667cb569381",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan_9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsDIzBHbRhgsT8yrZaGvu5KS4lGmZMI-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
